@@ -65,35 +65,35 @@ export default function LandingPage() {
           handle: "@security_lead",
           testimonial: "The first security paradigm shift in a decade. We've effectively eliminated data exfiltration risks.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg?_wi=1",
         },
         {
           name: "Michael C.",
           handle: "@cto_fintech",
           testimonial: "Deception-based defense is no longer optional. SDF delivers unparalleled visibility.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg?_wi=1",
         },
         {
           name: "Elena R.",
           handle: "@ciso_saas",
           testimonial: "The impact on our breach prevention ROI was immediate. Truly breakthrough technology.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg?_wi=1",
         },
         {
           name: "David K.",
           handle: "@soc_architect",
           testimonial: "Automated response and decoy fidelity are best-in-class.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg?_wi=1",
         },
         {
           name: "Jennifer M.",
           handle: "@enterprise_sec",
           testimonial: "Seamless integration and rock-solid defense posture.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg?_wi=1",
         },
       ]}
       buttons={[
@@ -181,21 +181,21 @@ export default function LandingPage() {
         {
           title: "AI Behavioral Intelligence",
           description: "Continuous, adaptive profiling of user and entity behavior patterns to detect anomalies instantly.",
-          imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg?_wi=1",
           titleIconSrc: "Zap",
           buttonText: "Explore",
         },
         {
           title: "Dynamic Decoy Systems",
           description: "Automated deployment of undetectable, high-fidelity decoys that mimic your most sensitive data assets.",
-          imageSrc: "http://img.b2bpic.net/free-photo/smartwatch-with-different-types-graphics_1134-417.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smartwatch-with-different-types-graphics_1134-417.jpg?_wi=1",
           titleIconSrc: "Shield",
           buttonText: "Explore",
         },
         {
           title: "Invisible Threat Neutralization",
           description: "Detect, track, and neutralize sophisticated attackers before any valuable data leaves your network.",
-          imageSrc: "http://img.b2bpic.net/free-vector/flat-gradient-infographic-with-stats_52683-8683.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/flat-gradient-infographic-with-stats_52683-8683.jpg?_wi=1",
           titleIconSrc: "Eye",
           buttonText: "Explore",
         },
@@ -216,21 +216,21 @@ export default function LandingPage() {
           value: "99%",
           title: "Breach Impact Reduction",
           description: "Measured in pilot enterprise deployments over 12 months.",
-          imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg?_wi=2",
         },
         {
           id: "m2",
           value: "2.4x",
           title: "Earlier Detection Rate",
           description: "Compared to traditional signature-based detection frameworks.",
-          imageSrc: "http://img.b2bpic.net/free-photo/smartwatch-with-different-types-graphics_1134-417.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smartwatch-with-different-types-graphics_1134-417.jpg?_wi=2",
         },
         {
           id: "m3",
           value: "0",
           title: "Successful Data Theft",
           description: "In all simulated attacks against the full SDF fabric.",
-          imageSrc: "http://img.b2bpic.net/free-vector/flat-gradient-infographic-with-stats_52683-8683.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/flat-gradient-infographic-with-stats_52683-8683.jpg?_wi=2",
         },
       ]}
       title="Quantifiable Risk Reduction"
@@ -251,7 +251,7 @@ export default function LandingPage() {
           quote: "The first security paradigm shift in a decade. We've effectively eliminated data exfiltration risks.",
           tag: "Trusted",
           avatarSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg?_wi=2",
         },
         {
           id: "t2",
@@ -261,7 +261,7 @@ export default function LandingPage() {
           quote: "Deception-based defense is no longer optional. SDF delivers unparalleled visibility.",
           tag: "Trusted",
           avatarSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg?_wi=2",
         },
         {
           id: "t3",
@@ -271,7 +271,7 @@ export default function LandingPage() {
           quote: "The impact on our breach prevention ROI was immediate. Truly breakthrough technology.",
           tag: "Trusted",
           avatarSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg?_wi=2",
         },
         {
           id: "t4",
@@ -281,7 +281,7 @@ export default function LandingPage() {
           quote: "Automated response and decoy fidelity are best-in-class.",
           tag: "Trusted",
           avatarSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg?_wi=2",
         },
         {
           id: "t5",
@@ -291,7 +291,7 @@ export default function LandingPage() {
           quote: "Seamless integration and rock-solid defense posture.",
           tag: "Trusted",
           avatarSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg?_wi=2",
         },
       ]}
       title="Trusted by Enterprise Leaders"
