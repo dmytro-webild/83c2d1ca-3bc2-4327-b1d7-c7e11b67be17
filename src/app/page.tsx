@@ -46,11 +46,11 @@ export default function LandingPage() {
       title="Data that disappears for attackers"
       description="Schrödinger Data Fabric serves real data to trusted users and undetectable decoys to threats—making stolen data worthless before it leaves your network."
       testimonials={[
-        { name: "Sarah J.", handle: "@security_lead", testimonial: "The first security paradigm shift in a decade. We've effectively eliminated data exfiltration risks.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg" },
-        { name: "Michael C.", handle: "@cto_fintech", testimonial: "Deception-based defense is no longer optional. SDF delivers unparalleled visibility.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg" },
-        { name: "Elena R.", handle: "@ciso_saas", testimonial: "The impact on our breach prevention ROI was immediate. Truly breakthrough technology.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg" },
-        { name: "David K.", handle: "@soc_architect", testimonial: "Automated response and decoy fidelity are best-in-class.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg" },
-        { name: "Jennifer M.", handle: "@enterprise_sec", testimonial: "Seamless integration and rock-solid defense posture.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg" }
+        { name: "Sarah J.", handle: "@security_lead", testimonial: "The first security paradigm shift in a decade. We've effectively eliminated data exfiltration risks.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg?_wi=1" },
+        { name: "Michael C.", handle: "@cto_fintech", testimonial: "Deception-based defense is no longer optional. SDF delivers unparalleled visibility.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg?_wi=1" },
+        { name: "Elena R.", handle: "@ciso_saas", testimonial: "The impact on our breach prevention ROI was immediate. Truly breakthrough technology.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg?_wi=1" },
+        { name: "David K.", handle: "@soc_architect", testimonial: "Automated response and decoy fidelity are best-in-class.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg?_wi=1" },
+        { name: "Jennifer M.", handle: "@enterprise_sec", testimonial: "Seamless integration and rock-solid defense posture.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg?_wi=1" }
       ]}
       buttons={[{ text: "See the attack demo", href: "#contact" }]}
       imageSrc="http://img.b2bpic.net/free-photo/artificial-intelligence-concept_23-2151977493.jpg"
@@ -90,9 +90,9 @@ export default function LandingPage() {
       animationType="slide-up"
       useInvertedBackground={false}
       features={[
-        { title: "AI Behavioral Intelligence", description: "Profiling behavior patterns to detect anomalies.", imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg", titleIconSrc: "Zap", buttonText: "Explore" },
-        { title: "Dynamic Decoy Systems", description: "Automated high-fidelity decoys that mimic data.", imageSrc: "http://img.b2bpic.net/free-photo/smartwatch-with-different-types-graphics_1134-417.jpg", titleIconSrc: "Shield", buttonText: "Explore" },
-        { title: "Invisible Threat Neutralization", description: "Neutralize attackers before data leaves.", imageSrc: "http://img.b2bpic.net/free-vector/flat-gradient-infographic-with-stats_52683-8683.jpg", titleIconSrc: "Eye", buttonText: "Explore" }
+        { title: "AI Behavioral Intelligence", description: "Profiling behavior patterns to detect anomalies.", imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg?_wi=1", titleIconSrc: "Zap", buttonText: "Explore" },
+        { title: "Dynamic Decoy Systems", description: "Automated high-fidelity decoys that mimic data.", imageSrc: "http://img.b2bpic.net/free-photo/smartwatch-with-different-types-graphics_1134-417.jpg?_wi=1", titleIconSrc: "Shield", buttonText: "Explore" },
+        { title: "Invisible Threat Neutralization", description: "Neutralize attackers before data leaves.", imageSrc: "http://img.b2bpic.net/free-vector/flat-gradient-infographic-with-stats_52683-8683.jpg?_wi=1", titleIconSrc: "Eye", buttonText: "Explore" }
       ]}
       title="Paradigm Shift in Threat Prevention"
       description="Eliminate attacker incentives through advanced deception."
@@ -105,9 +105,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       metrics={[
-        { id: "m1", value: "99%", title: "Breach Reduction", description: "Measured over 12 months.", imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg" },
-        { id: "m2", value: "2.4x", title: "Detection Rate", description: "Improved detection speed.", imageSrc: "http://img.b2bpic.net/free-photo/smartwatch-with-different-types-graphics_1134-417.jpg" },
-        { id: "m3", value: "0", title: "Successful Theft", description: "Simulated attack results.", imageSrc: "http://img.b2bpic.net/free-vector/flat-gradient-infographic-with-stats_52683-8683.jpg" }
+        { id: "m1", value: "99%", title: "Breach Reduction", description: "Measured over 12 months.", imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg?_wi=2" },
+        { id: "m2", value: "2.4x", title: "Detection Rate", description: "Improved detection speed.", imageSrc: "http://img.b2bpic.net/free-photo/smartwatch-with-different-types-graphics_1134-417.jpg?_wi=2" },
+        { id: "m3", value: "0", title: "Successful Theft", description: "Simulated attack results.", imageSrc: "http://img.b2bpic.net/free-vector/flat-gradient-infographic-with-stats_52683-8683.jpg?_wi=2" }
       ]}
       title="Quantifiable Risk Reduction"
       description="Transform your security posture proactively."
@@ -119,11 +119,11 @@ export default function LandingPage() {
       textboxLayout="split-description"
       useInvertedBackground={false}
       testimonials={[
-        { id: "t1", name: "Sarah J.", date: "Jan 2025", title: "CISO", quote: "Effectively eliminated data exfiltration.", tag: "Trusted", avatarSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg", imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg" },
-        { id: "t2", name: "Michael C.", date: "Dec 2024", title: "CTO", quote: "Unparalleled visibility.", tag: "Trusted", avatarSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg", imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg" },
-        { id: "t3", name: "Elena R.", date: "Nov 2024", title: "CISO", quote: "Breakthrough technology.", tag: "Trusted", avatarSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg", imageSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg" },
-        { id: "t4", name: "David K.", date: "Oct 2024", title: "Architect", quote: "Best-in-class response.", tag: "Trusted", avatarSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg", imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg" },
-        { id: "t5", name: "Jennifer M.", date: "Sep 2024", title: "Security Lead", quote: "Rock-solid posture.", tag: "Trusted", avatarSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg", imageSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg" }
+        { id: "t1", name: "Sarah J.", date: "Jan 2025", title: "CISO", quote: "Effectively eliminated data exfiltration.", tag: "Trusted", avatarSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg", imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg?_wi=2" },
+        { id: "t2", name: "Michael C.", date: "Dec 2024", title: "CTO", quote: "Unparalleled visibility.", tag: "Trusted", avatarSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg", imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-bearded-smiling-black-man-wool-suit_613910-16049.jpg?_wi=2" },
+        { id: "t3", name: "Elena R.", date: "Nov 2024", title: "CISO", quote: "Breakthrough technology.", tag: "Trusted", avatarSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg", imageSrc: "http://img.b2bpic.net/free-photo/african-american-male-professional-works-desk-corporation_482257-122689.jpg?_wi=2" },
+        { id: "t4", name: "David K.", date: "Oct 2024", title: "Architect", quote: "Best-in-class response.", tag: "Trusted", avatarSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg", imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg?_wi=2" },
+        { id: "t5", name: "Jennifer M.", date: "Sep 2024", title: "Security Lead", quote: "Rock-solid posture.", tag: "Trusted", avatarSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg", imageSrc: "http://img.b2bpic.net/free-photo/data-center-software-developer-analyzing-program-logs-metrics-close-up_482257-126787.jpg?_wi=2" }
       ]}
       title="Trusted by Leaders"
       description="Organizations globally choose Schrödinger."
